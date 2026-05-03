@@ -1,0 +1,160 @@
+section
+3.1-Q2
+CONSTRAINT_NAME	CHECK_CLAUSE
+users_chk_1	(`level` in (1,2,3))
+section
+3.1-Q3
+section
+3.2-Q2
+risk_level	avg_files_changed	request_count
+Critical	6.29	7
+High	13.91	11
+Medium	7.50	10
+Low	4.79	14
+section
+3.2-Q3
+manager	pending_requests
+amit.patel	2
+sneha.reddy	2
+anjali.mehta	1
+arjun.nair	1
+deepika.rao	1
+kavya.krishnan	1
+pooja.desai	1
+rahul.joshi	1
+sanjay.gupta	1
+vikram.singh	1
+section
+3.3-Q2
+participant
+abhishek.das
+aditya.sharma
+akash.thakur
+amit.patel
+ananya.rane
+anjali.mehta
+aravind.pillai
+arjun.nair
+aryan.dev
+ashwin.hegde
+ayush.arora
+darshan.parikh
+divya.kulkarni
+gaurav.bhardwaj
+hardik.shah
+section
+3.3-Q3
+request_id	status
+cr-020	Rejected
+cr-021	Rejected
+cr-022	Rejected
+cr-023	Merged
+cr-024	Merged
+cr-025	Merged
+cr-030	Rejected
+cr-mlbf8kpw	Merged
+cr-mlbfa70s	Merged
+cr-mlbfht2e	Merged
+cr-mlbfi1g2	Merged
+cr-mlbfi8f5	Merged
+cr-mlbgq3wa	Merged
+cr-mlbgugev	Merged
+section
+3.4-Q2
+id	files_changed	risk_level
+cr-023	42	High
+cr-020	25	Critical
+cr-033	22	Medium
+cr-013	18	High
+cr-031	16	High
+cr-017	15	Low
+cr-029	14	High
+cr-018	13	High
+cr-003	12	High
+cr-011	11	High
+section
+3.4-Q3
+manager_id	username
+mgr1	amit.patel
+mgr4	anjali.mehta
+mgr7	arjun.nair
+mgr10	deepika.rao
+mgr6	kavya.krishnan
+mgr8	pooja.desai
+mgr5	rahul.joshi
+mgr9	sanjay.gupta
+mgr2	sneha.reddy
+mgr3	vikram.singh
+section
+3.5-Q2
+id	status	total_approvals
+cr-018	Approved	2
+cr-022	Rejected	2
+cr-023	Merged	2
+cr-029	Approved	2
+cr-011	Awaiting Senior Approval	1
+cr-012	Awaiting Senior Approval	1
+cr-013	Awaiting Senior Approval	1
+cr-014	Approved	1
+cr-015	Approved	1
+cr-016	Approved	1
+cr-017	Approved	1
+cr-019	Approved	1
+section
+3.5-Q3
+developer	manager	senior_manager
+abhishek.das	anjali.mehta	rajesh.kumar
+aditya.sharma	amit.patel	rajesh.kumar
+ajay.singh	rohan.chopra	anil.verma
+akash.thakur	vikram.singh	rajesh.kumar
+amit.rawat	sanjay.gupta	priya.sharma
+ananya.rane	rahul.joshi	rajesh.kumar
+anita.tiwari	manoj.saxena	anil.verma
+ankit.sinha	sneha.reddy	rajesh.kumar
+antony.fernandes	nisha.pillai	anil.verma
+aparna.nayak	kavya.krishnan	priya.sharma
+aravind.pillai	arjun.nair	priya.sharma
+aryan.dev	priya.singh	anil.verma
+section
+3.6-Q2
+id	author	risk_level	status	hours_pending
+cr-013	simran.kohli	High	Awaiting Senior Approval	1122
+cr-012	ananya.rane	Critical	Awaiting Senior Approval	1054
+cr-034	pallavi.ghosh	High	Awaiting Senior Approval	1046
+cr-011	varun.kapoor	High	Awaiting Senior Approval	1030
+cr-010	ravi.shankar	High	Pending	1014
+cr-032	rohit.mishra	Critical	Pending	1013
+cr-008	hardik.shah	Critical	Pending	1011
+cr-006	karthik.nambiar	High	Pending	1009
+cr-031	tanvi.bhatt	High	Pending	1007
+cr-003	akash.thakur	High	Pending	1006
+section
+3.6-Q3
+manager_id	manager_username	developers_in_view
+mgr1	amit.patel	7
+mgr4	anjali.mehta	7
+mgr7	arjun.nair	7
+mgr10	deepika.rao	7
+mgr13	karan.bhatia	7
+mgr6	kavya.krishnan	7
+mgr12	meera.iyer	7
+mgr14	nisha.pillai	7
+mgr8	pooja.desai	7
+mgr5	rahul.joshi	7
+section
+3.7-Q2
+TRIGGER_NAME	EVENT_MANIPULATION	EVENT_OBJECT_TABLE	ACTION_TIMING
+trg_after_insert_trigger_demo	INSERT	trigger_demo_events	AFTER
+section
+3.7-Q3
+id	event_id	action_note
+2	2	Inserted event: Review2 Trigger Validation - Second Run
+1	1	Inserted event: Review2 Trigger Validation
+section
+3.8-Q2
+cursor_generated_rows
+17
+section
+3.8-Q3
+manager_id	pending_requests
+mgr1	2

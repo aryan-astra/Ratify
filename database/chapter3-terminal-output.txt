@@ -1,0 +1,89 @@
+===== 3.1 Constraints =====
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+approvals	0	uq_approvals_unique_reviewer_per_cr	1	change_request_id	A	30	NULL	NULL		BTREE			YES	NULL
+approvals	0	uq_approvals_unique_reviewer_per_cr	2	reviewer_id	A	32	NULL	NULL		BTREE			YES	NULL
+
+===== 3.2 Aggregate Functions =====
+risk_level	total_requests	pending_requests
+Critical	7	3
+High	11	4
+Medium	10	3
+Low	14	2
+
+===== 3.3 Sets (UNION) =====
+request_set	request_id	risk_level	status
+Needs Senior Review	cr-002	Critical	Pending
+Critical Risk	cr-002	Critical	Pending
+Needs Senior Review	cr-003	High	Pending
+Needs Senior Review	cr-006	High	Pending
+Needs Senior Review	cr-008	Critical	Pending
+Critical Risk	cr-008	Critical	Pending
+Needs Senior Review	cr-010	High	Pending
+Needs Senior Review	cr-011	High	Awaiting Senior Approval
+Needs Senior Review	cr-012	Critical	Awaiting Senior Approval
+Critical Risk	cr-012	Critical	Awaiting Senior Approval
+Needs Senior Review	cr-013	High	Awaiting Senior Approval
+Needs Senior Review	cr-018	High	Approved
+Needs Senior Review	cr-020	Critical	Rejected
+Critical Risk	cr-020	Critical	Rejected
+Needs Senior Review	cr-022	Critical	Rejected
+Critical Risk	cr-022	Critical	Rejected
+Needs Senior Review	cr-023	High	Merged
+Needs Senior Review	cr-029	High	Approved
+Needs Senior Review	cr-031	High	Pending
+Needs Senior Review	cr-032	Critical	Pending
+
+===== 3.4 Subqueries =====
+id	author_id	risk_level	status
+cr-mlbgugev	478162e8-ead4-4d5f-bb75-a04ad85f26eb	Low	Merged
+cr-mlbgq3wa	478162e8-ead4-4d5f-bb75-a04ad85f26eb	Low	Merged
+cr-mlbfi8f5	478162e8-ead4-4d5f-bb75-a04ad85f26eb	Critical	Merged
+cr-mlbfi1g2	478162e8-ead4-4d5f-bb75-a04ad85f26eb	High	Merged
+cr-mlbfht2e	478162e8-ead4-4d5f-bb75-a04ad85f26eb	Low	Merged
+cr-mlbfa70s	478162e8-ead4-4d5f-bb75-a04ad85f26eb	Medium	Merged
+cr-mlbf8kpw	478162e8-ead4-4d5f-bb75-a04ad85f26eb	Low	Merged
+
+===== 3.5 Joins =====
+id	author	commit_hash	files_changed	risk_level	status
+cr-mlbgugev	aryan.dev	1156729da76f63ab414dd3bfb4cf7202c8e6773d	1	Low	Merged
+cr-mlbgq3wa	aryan.dev	89bbe03a29acd0857f435f8a3e4af24cf2698062	1	Low	Merged
+cr-mlbfi8f5	aryan.dev	06cdd511c002e1104701949340670a31406586bc	1	Critical	Merged
+cr-mlbfi1g2	aryan.dev	de43db84e1dc58e6ca1f4fe0a22c57f21b5c6ab1	1	High	Merged
+cr-mlbfht2e	aryan.dev	9fe5426ee47f02ff55df1e016cce001d7f2ee640	1	Low	Merged
+cr-mlbfa70s	aryan.dev	3dda72867941300d33bd0244b21522f7e1bc164a	1	Medium	Merged
+cr-mlbf8kpw	aryan.dev	2c0f652552ce6de82334f800a31c9c74d722ef73	1	Low	Merged
+cr-001	aditya.sharma	a1b2c3d	5	Medium	Pending
+cr-002	isha.pandey	e4f5g6h	2	Critical	Pending
+cr-003	akash.thakur	i7j8k9l	12	High	Pending
+cr-004	ayush.arora	m0n1o2p	4	Medium	Pending
+cr-031	tanvi.bhatt	p1q2r3s	16	High	Pending
+
+===== 3.6 Views =====
+manager_name	pending_count	approved_count	rejected_count	approval_rate
+Amit Patel	2	2	0	100.00
+Sneha Reddy	2	3	0	100.00
+Pooja Desai	1	0	1	0.00
+Arjun Nair	1	1	0	100.00
+Deepika Rao	1	0	0	NULL
+Sanjay Gupta	1	0	0	NULL
+Kavya Krishnan	1	1	0	100.00
+Rahul Joshi	1	1	1	50.00
+Anjali Mehta	1	1	2	33.33
+Vikram Singh	1	3	0	100.00
+
+===== 3.7 Triggers =====
+id	event_id	action_note	logged_at
+1	1	Inserted event: Review2 Trigger Validation	2026-03-20 02:57:14
+
+===== 3.8 Cursors =====
+manager_id	pending_requests	generated_at
+mgr1	2	2026-03-20 02:57:15
+mgr2	2	2026-03-20 02:57:15
+mgr10	1	2026-03-20 02:57:15
+mgr3	1	2026-03-20 02:57:15
+mgr4	1	2026-03-20 02:57:15
+mgr5	1	2026-03-20 02:57:15
+mgr6	1	2026-03-20 02:57:15
+mgr7	1	2026-03-20 02:57:15
+mgr8	1	2026-03-20 02:57:15
+mgr9	1	2026-03-20 02:57:15
