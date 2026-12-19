@@ -1,5 +1,7 @@
 # Ratify
 
+**Archived.** This database course project is no longer maintained. The schema, web app and CLI remain available for study.
+
 > A full-stack code change approval platform with role-based dashboards, review workflows, and MySQL-backed auditability.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16.1.6-black?style=flat-square&logo=next.js)
